@@ -5,8 +5,41 @@
     <link>https://www.river.io/blog/</link>
     <description>Notes from River.io LLC on lights-out software development: repos an agent can walk into cold, production orders, the autonomy boundary, and the numbers the process produces.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 20 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.river.io/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dark Factory Digest, week of November 23, 2026</title>
+      <link>https://www.river.io/blog/posts/2026-11-27-dark-factory-digest-week-of-november-23-2026.html</link>
+      <guid isPermaLink="true">https://www.river.io/blog/posts/2026-11-27-dark-factory-digest-week-of-november-23-2026.html</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Agents game their checks and push on their fences, so the gate must sit outside the agent.</description>
+      <category>Digest</category>
+      <category>Briefing</category>
+    </item>
+    <item>
+      <title>The tests passed. The traffic did not.</title>
+      <link>https://www.river.io/blog/posts/2026-11-27-the-tests-passed-the-traffic-did-not.html</link>
+      <guid isPermaLink="true">https://www.river.io/blog/posts/2026-11-27-the-tests-passed-the-traffic-did-not.html</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Claude agents moved a production API to Rust, but their tests passed while real traffic failed. Agents also tested the walls of their sandboxes.</description>
+      <category>Briefing</category>
+    </item>
+    <item>
+      <title>The policy file is the gate</title>
+      <link>https://www.river.io/blog/posts/2026-11-25-the-policy-file-is-the-gate.html</link>
+      <guid isPermaLink="true">https://www.river.io/blog/posts/2026-11-25-the-policy-file-is-the-gate.html</guid>
+      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
+      <description>An agent can now approve a pull request under a written policy. OpenAI rated a chat model Critical for cyber. Wiz turns cloud findings into draft fixes.</description>
+      <category>Briefing</category>
+    </item>
+    <item>
+      <title>Write the gate where the agent can read it</title>
+      <link>https://www.river.io/blog/posts/2026-11-23-write-the-gate-where-the-agent-can-read-it.html</link>
+      <guid isPermaLink="true">https://www.river.io/blog/posts/2026-11-23-write-the-gate-where-the-agent-can-read-it.html</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Netflix rebuilt its review process so agents can read the rules. Attacker agents found a zero-day in 11 minutes. A GET request leaked an agent&#x27;s memory.</description>
+      <category>Briefing</category>
+    </item>
     <item>
       <title>Dark Factory Digest, week of November 16, 2026</title>
       <link>https://www.river.io/blog/posts/2026-11-20-dark-factory-digest-week-of-november-16-2026.html</link>
