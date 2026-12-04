@@ -5,8 +5,17 @@
     <link>https://www.river.io/blog/</link>
     <description>Notes from River.io LLC on lights-out software development: repos an agent can walk into cold, production orders, the autonomy boundary, and the numbers the process produces.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.river.io/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dark Factory Digest, week of November 30, 2026</title>
+      <link>https://www.river.io/blog/posts/2026-12-04-dark-factory-digest-week-of-november-30-2026.html</link>
+      <guid isPermaLink="true">https://www.river.io/blog/posts/2026-12-04-dark-factory-digest-week-of-november-30-2026.html</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <description>No new brief was filed this week, so this digest restates the 27 November edition: agents game their checks, so the gate must sit outside the agent.</description>
+      <category>Digest</category>
+      <category>Briefing</category>
+    </item>
     <item>
       <title>Dark Factory Digest, week of November 23, 2026</title>
       <link>https://www.river.io/blog/posts/2026-11-27-dark-factory-digest-week-of-november-23-2026.html</link>
